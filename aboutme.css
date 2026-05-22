@@ -1,0 +1,350 @@
+/* ===== RESET ===== */
+
+*{
+  margin:0;
+  box-sizing:border-box;
+  font-family:"Times New Roman", serif;
+}
+
+body{
+  background:#efefef;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  overflow: hidden;
+}
+
+
+/* ===== JUDUL (SAMAKAN STYLE.CSS) ===== */
+
+.title{
+  color:#8b0000;
+  font-size:30px;
+  margin-left:15px;
+  margin-top:5px;
+  margin-bottom:5px;
+  font-weight:normal;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+  background:#a00000;
+  padding:0;
+  display:flex;
+  align-items:center;
+}
+
+.menu{
+  display:flex;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  padding:14px 25px;
+  font-size:18px;
+  font-family:lucida sans;
+  font-weight:normal;
+  transition:0.3s;
+}
+
+.menu a.active{
+  background:#d9d9d9;
+  color:black;
+}
+
+.menu a:hover{
+  background:#d9d9d9;
+  color:black;
+}
+
+.madeby{
+  margin-left:auto;
+  margin-right:15px;
+  background:white;
+  padding:8px 20px;
+  border-radius:20px;
+  font-size:18px;
+}
+
+/* ===== LAYOUT (SAMAKAN STYLE.CSS) ===== */
+
+.container{
+  display:flex;
+  gap:50px;
+  padding:20px 55px;
+  flex:1;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+  width: 280px;
+  border-right: 2px solid #a00000;
+  padding-right: 25px;
+  padding-top: 20px;  /* jarak konten dari atas, bukan container */
+  padding-left: 2px;
+  flex-shrink: 0;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar li{
+  margin:45px 0;
+  font-size:22px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.sidebar li:hover{
+  color:#8e8d85;
+  transform:translateX(5px);
+}
+
+
+
+/* ===== CONTENT ===== */
+
+/* ===== CONTENT ===== */
+
+.content {
+  flex: 1;
+  padding: 20px 55px 20px 40px;
+}
+
+.box {
+  background: #dcdcdc;
+  padding: 20px;
+}
+
+.inner-box {
+  background: #f3f3f3;
+  padding: 25px;
+  min-height: 400px;
+}
+
+/* ===== ISI ===== */
+
+.content-item {
+  display: none;
+  font-size: 22px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.content-item.active {
+  display: block;
+}
+
+h2 {
+  margin-bottom: 40px;
+  text-decoration: underline;
+  text-align: left;
+  font-weight: normal;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer{
+  background:#a00000;
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:22px;
+  font-weight:normal;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 50px;
+  padding: 0 0 0 0;  /* hapus semua padding */
+  flex: 1;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 276px;
+  border-right: 2px solid #a00000;
+  padding-right: 25px;
+  padding-top: 20px;  /* ← hanya padding-top, BUKAN margin-top */
+}
+
+/* FOOTER */
+footer{
+  background:#a00000;
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:22px;
+  font-weight:normal;
+  margin-top:auto;
+}
+html, body{
+  height:100%;
+}
+
+body{
+  background:#efefef;
+  display:flex;
+  flex-direction:column;
+}
+
+.hobi-grid {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.hobi-item {
+  text-align: center;
+  font-size: 18px;
+}
+
+.foto-hobi {
+  width: 170px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.foto-hobi:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-left: 10px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+.skill-name {
+  display: none;
+}
+
+.skill-item {
+  margin: 50px 0;  /* ← jarak antar bar */
+  gap: 0;
+}
+
+.skill-bar {
+  width: 100%;
+  background: #f0f0f0;  /* ← abu-abu muda untuk background bar */
+  height: 50px;
+}
+
+.skill-fill {
+  background: #8b0000;  /* ← merah */
+  height: 100%;
+}
+
+.content {
+  flex: 1;
+  padding: 20px 40px;  /* ← padding biar background tidak full */
+  background: #d9d9d9;
+  margin: 20px 30px;   /* ← tambah margin biar ada jarak dari tepi */
+}
+
+.skill-persen {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  float: right;
+  padding-right: 10px;
+  line-height: 50px;  /* samain sama height bar */
+}
+
+.skills-section {
+  margin: 20px 55px;
+  background: #dcdcdc;
+  padding-bottom: 30px;
+}
+
+.skills-title {
+  margin: 0;
+  padding: 10px 15px;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.skills-grid {
+  background: #f3f3f3;
+  margin: 0 10px;
+  padding: 17px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skill-card {
+  background: #efefef;
+  border: 2px solid #d0d0d0;
+  width: 220px;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.skill-icon {
+  font-size: 28px;
+}
+
+.skill-name {
+  font-size: 15px;
+  font-family: "Times New Roman", serif;
+  font-weight: bold;
+}
+
+.skill-desc {
+  font-size: 13px;
+  color: black;
+  line-height: 1.5;
+  font-family: "Times New Roman", serif;
+}
+
+.skill-card.placeholder {
+  border: 2px dashed #bbb;
+  background: #e8e8e8;
+}
+
+.skill-card.placeholder .skill-name {
+  color: #aaa;
+  font-style: italic;
+  font-weight: normal;
+}
+
+.skill-card.placeholder .skill-icon {
+  color: #bbb;
+}
+

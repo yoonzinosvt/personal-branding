@@ -1,0 +1,263 @@
+body{
+  margin: 0;
+  background:#efefef;
+  font-family: "Times New Roman", serif;
+  width: 100%;
+  min-height:100%;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* TITLE */
+
+.title{
+  color:#8b0000;
+  font-size:30px;
+  margin-left:15px;
+  margin-top:5px;
+  margin-bottom: 5px;
+  font-weight:normal;
+}
+
+/* NAVBAR */
+
+.navbar{
+  background:#a00000;
+  padding:0;
+  display:flex;
+  align-items:center;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  padding:14px 25px;
+  font-size:18px;
+  font-family:lucida sans;
+  font-weight:normal;
+}
+
+.navbar a.active{
+  background:#d9d9d9;
+  color:black;
+}
+
+.navbar a:hover{
+  background:#d9d9d9;
+  color:black;
+}
+
+.madeby{
+  margin-left:auto;
+  margin-right:15px;
+  background:white;
+  padding:8px 20px;
+  border-radius:20px;
+  font-size:18px;
+}
+
+/* MAIN */
+
+.container{
+  display:flex;
+  gap:50px;
+  padding:20px 55px;
+  flex: 1;
+}
+
+/* LEFT */
+
+.left-side{
+  width:280px;
+}
+
+.social-box{
+  background:#f3f3f3;
+  border:2px solid #d0d0d0;
+  padding:10px;
+  margin-bottom:20px;
+}
+
+.social-box ol{
+  margin:0;
+  padding-left:30px;
+}
+
+.social-box li{
+  font-size:20px;
+  margin:10px 0;
+ 
+}
+
+.social-box a{
+  color:black;
+  letter-spacing:4px;
+}
+
+.social-box a:hover {
+  color: #555;  /* ← warna saat di-hover */
+}
+
+.owl{
+  width:100%;
+  height:140px;
+  object-fit:cover;
+  border:2px solid darkred;
+}
+
+/* PROFILE */
+
+
+.profile-box{
+  background:#dcdcdc;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+}
+
+.text{
+  .text{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position: relative;
+  transform: translateY(-50px);;
+}
+}
+
+.text h2{
+  font-size:25px;
+  margin:0;
+  font-weight:normal;
+  text-align: center;
+}
+
+.text p{
+  font-size:18px;
+  margin:8px 0;
+  padding-inline: 40px;
+  text-align: center;
+}
+
+button{
+  margin-top:40px;
+  padding:5px 20px;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.profile{
+  width:400px;
+  height:250px;
+  object-fit:cover;
+}
+
+/* MEME */
+
+.meme-section{
+  margin:0 55px 20px;
+  background:#dcdcdc;
+  padding-bottom:35px;
+}
+
+.meme-section h2{
+  margin:0;
+  padding:10px 15px;
+  font-size:22px;
+  font-weight:normal;
+}
+
+.meme-box{
+  background:#f3f3f3;
+  margin:0 10px;
+  padding:10px;
+  display:flex;
+  gap:15px;
+  min-height:90px;
+  justify-content: center;
+}
+
+.meme-box img{
+  width:95px;
+  height:95px;
+  object-fit:cover;
+}
+
+/* FOOTER */
+
+footer{
+  background:#a00000;
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:22px;
+  font-weight:normal;
+  margin-top: auto;
+}
+
+.click-btn{
+  margin-top:40px;
+  padding:5px 20px;
+  font-size:18px;
+  border-radius:8px;
+  border:2px solid #555;
+  background:#efefef;
+  color:black;
+  text-decoration:none;
+  display:inline-block;
+  font-family:inherit;
+}
+
+.click-btn:hover{
+  background:#dcdcdc;
+}
+
+.click-btn{
+  display:block;
+  width:fit-content;
+  margin:40px auto 0;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-left: 10px;
+}
+
+.quote-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  max-width: 200px;
+}
+
+.quote-text {
+  font-size: 20px;
+  font-style: italic;
+  color: black;
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.quote-author {
+  font-size: 16px;
+  color: #8b0000;
+  margin: 0;
+}

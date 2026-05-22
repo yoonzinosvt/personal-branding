@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me</title>
+
+  <!-- HUBUNGKAN CSS -->
+  <link rel="stylesheet" href="aboutme.css">
+</head>
+
+<body>
+
+  <!-- JUDUL -->
+  <div class="header-title">
+  <img src="img/produkdukdudk (8).png" class="logo" alt="logo">
+  <h1 class="title">dila still ongoing</h1>
+</div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="menu">
+      <a href="index.html">homepage</a>
+      <a href="about.html" class="active">about me</a>
+      <a href="skills.html">skills</a>
+      <a href="porto.html">portfolio</a>
+      <a href="cv.html">cv</a>
+    </div>
+
+    <div class="madeby">
+      made by : @dila
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+
+    <!-- KIRI -->
+    <div class="sidebar">
+      <ul>
+        <li class="active" onclick="showContent('keluarga', this)">
+          >> family background
+        </li>
+
+        <li onclick="showContent('pendidikan', this)">
+          >> education
+        </li>
+
+        <li onclick="showContent('hobi', this)">
+          >> hobbies
+        </li>
+
+        <li onclick="showContent('citacita', this)">
+          >> goals
+        </li>
+
+        <li onclick="showContent('skills', this)">
+          >> soft skills
+        </li>
+      </ul>
+    </div>
+
+    <!-- KANAN -->
+    <div class="content">
+      <div class="box">
+        <div class="inner-box">
+
+          <!-- RIWAYAT KELUARGA -->
+          <div id="keluarga" class="content-item active">
+            <h2>family background</h2>
+
+            Saya lahir di kota wonosobo dan besar di semarang, dalam sebuah keluarga sederhana yang hangat dan penuh kasih sayang. Ibu saya adalah seorang ibu rumah tangga. Saya merupakan anak tunggal. Keluarga saya mengajarkan banyak nilai penting dalam hidup, seperti pentingnya pendidikan, kejujuran, dan kerja keras. Dukungan dari keluarga menjadi motivasi terbesar saya untuk terus belajar dan berkembang menjadi pribadi yang lebih baik.
+          </div>
+
+          <!-- RIWAYAT PENDIDIKAN -->
+          <div id="pendidikan" class="content-item">
+            <h2>education background</h2>
+
+            SD : SD Negeri 03 Palebon <br>
+            SMP : SMP Negeri 9 Semarang <br>
+            SMK : SMK Negeri 7 Semarang <br><br>
+
+            Saya mengambil jurusan Sistem Informasi Jaringan dan Aplikasi (SIJA)
+    
+          </div>
+
+          <!-- HOBI -->
+          <div id="hobi" class="content-item">
+            <h2>hobbies</h2>
+
+            <div class="hobi-grid">
+  <div class="hobi-item">
+    <img src="img/gambar.webp" class="foto-hobi">
+    <p>menggambar</p>
+  </div>
+  <div class="hobi-item">
+    <img src="img/crochet.jpg" class="foto-hobi">
+    <p>merajut</p>
+  </div>
+  <div class="hobi-item">
+    <img src="img/music.jpg" class="foto-hobi">
+    <p>mendengarkan musik</p>
+  </div>
+  <div class="hobi-item">
+    <img src="img/film.jpg" class="foto-hobi">
+    <p>menonton film</p>
+  </div>
+</div>
+
+          
+          </div>
+
+          <!-- CITA-CITA -->
+          <div id="citacita" class="content-item">
+            <h2>future goals</h2>
+
+            Saya ingin menjadi seorang artist/designer di masa mendatang karena itu adalah passion saya. <br>
+            jika menekuni website saya mungkin akan menjadi ui/ux designer, saya juga akan terus belajar <br>
+            dan membanggakan orang tua lalu masuk surga
+          </div>
+
+       <!-- SKILLS -->
+<div id="skills" class="content-item">
+
+  <h2>soft skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon">Creativity</div>
+      <div class="skill-name">Creativity</div>
+      <div class="skill-desc">Mampu menghasilkan ide-ide segar dan inovatif</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">Multilingual</div>
+      <div class="skill-name">Attention to detail</div>
+      <div class="skill-desc">Mampu berbicara lebih dari 1 bahasa</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">Fast learner</div>
+      <div class="skill-name">Fast learner</div>
+      <div class="skill-desc">Cepat memahami hal baru</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">Empathy</div>
+      <div class="skill-name">Empathy</div>
+      <div class="skill-desc">Peka terhadap perasaan dan kebutuhan orang lain</div>
+    </div>
+  </div>
+
+ 
+
+</div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © calon penghuni surga
+  </footer>
+
+  <script>
+    function showContent(id, element){
+
+      // sembunyikan semua isi
+      let contents =
+        document.querySelectorAll('.content-item');
+
+      contents.forEach(item => {
+        item.classList.remove('active');
+      });
+
+      // tampilkan isi yg dipilih
+      document.getElementById(id)
+      .classList.add('active');
+
+      // hapus active sidebar
+      let menus =
+        document.querySelectorAll('.sidebar li');
+
+      menus.forEach(item => {
+        item.classList.remove('active');
+      });
+
+      // active yg dipilih
+      element.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

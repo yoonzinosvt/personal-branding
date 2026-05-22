@@ -1,0 +1,162 @@
+body{
+  margin: 0;
+  background:#efefef;
+  font-family: "Times New Roman", serif;
+  width: 100%;
+  min-height:100%;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* TITLE */
+
+.title{
+  color:#8b0000;
+  font-size:30px;
+  margin-left:15px;
+  margin-top:5px;
+  margin-bottom: 5px;
+  font-weight:normal;
+}
+
+/* NAVBAR */
+
+.navbar{
+  background:#a00000;
+  padding:0;
+  display:flex;
+  align-items:center;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  padding:14px 25px;
+  font-size:18px;
+  font-family:lucida sans;
+  font-weight:normal;
+}
+
+.navbar a.active{
+  background:#d9d9d9;
+  color:black;
+}
+
+.navbar a:hover{
+  background:#d9d9d9;
+  color:black;
+}
+
+.madeby{
+  margin-left:auto;
+  margin-right:15px;
+  background:white;
+  padding:8px 20px;
+  border-radius:20px;
+  font-size:18px;
+}
+
+.sidebar {
+  width: 280px;
+  
+  padding-right: 25px;
+  padding-top: 70px;  /* jarak konten dari atas, bukan container */
+  padding-left: 2px;
+  flex-shrink: 0;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar li{
+  margin:70px 0;
+  font-size:25px;
+  cursor:pointer;
+  transition:0.3s;
+  margin-top: 30px;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-left: 10px;
+}
+
+.garis {
+  width: 1px;
+  background: #a00000;
+  margin: 0 62px;
+  flex-shrink: 0;
+  align-self: stretch;  /* ← tambah ini, biar tingginya ngikutin container */
+}
+
+
+.container {
+  display: flex;
+  flex: 1;
+  padding: 0;
+  min-height: calc(100vh - 175px); /* ← tambah ini */
+}
+
+footer {
+  background: #a00000;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: normal;
+  margin-top: auto;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+.skill-name {
+  display: none;
+}
+
+.skill-item {
+  margin: 50px 0;  /* ← jarak antar bar */
+  gap: 0;
+}
+
+.skill-bar {
+  width: 100%;
+  background: #f0f0f0;  /* ← abu-abu muda untuk background bar */
+  height: 50px;
+}
+
+.skill-fill {
+  background: #8b0000;  /* ← merah */
+  height: 100%;
+}
+
+.content {
+  flex: 1;
+  padding: 20px 40px;  /* ← padding biar background tidak full */
+  background: #d9d9d9;
+  margin: 20px 30px;   /* ← tambah margin biar ada jarak dari tepi */
+}
+
+.skill-persen {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  float: right;
+  padding-right: 10px;
+  line-height: 50px;  /* samain sama height bar */
+}
+
